@@ -19,7 +19,7 @@
             "open_issues": 17,
             "owner": "gendotnew",
             "repo": "books",
-            "stars": 7811,
+            "stars": 7812,
             "topics": [
               "awesome",
               "awesome-list",
@@ -80,7 +80,7 @@
             "open_issues": 8,
             "owner": "gendotnew",
             "repo": "blogs",
-            "stars": 533,
+            "stars": 532,
             "topics": [
               "awesome",
               "awesome-list",
@@ -252,7 +252,7 @@
             "open_issues": 4,
             "owner": "gendotnew",
             "repo": "alfred-workflows",
-            "stars": 2782,
+            "stars": 2781,
             "topics": [
               "alfred",
               "alfred-workflow",
@@ -308,7 +308,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-03-03T14:29:41Z",
-            "open_issues": 90,
+            "open_issues": 91,
             "owner": "gendotnew",
             "repo": "chrome-extensions",
             "stars": 482,
@@ -713,7 +713,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-09T07:19:36Z",
-            "open_issues": 234,
+            "open_issues": 239,
             "owner": "gendotnew",
             "repo": "macos-apps",
             "stars": 849,
@@ -946,7 +946,7 @@
             "open_issues": 103,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 543987,
+            "stars": 544461,
             "topics": [
               "awesome",
               "awesome-list",
@@ -994,7 +994,7 @@
             "open_issues": 10,
             "owner": "jnv",
             "repo": "lists",
-            "stars": 11683,
+            "stars": 11687,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1010,7 +1010,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:53:26.021Z",
+    "last_updated": "2026-11-29T01:30:14.339Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated lists on various topics",
